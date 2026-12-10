@@ -35,6 +35,7 @@ Some skills are hidden from the automatic list to save context. Read those direc
 
 ## Daily repo review (owner directive 2026-12-11)
 Every project reviews its own repo and master prompt (CLAUDE.md, MASTER_PROMPT.md or equivalent) once a day, even when the project is paused. Check that the master prompt matches the owner's current rules and the repo's real state: stale instructions, broken or failing workflows, dead links or services, open TODOs, rules that conflict. Fix what is safe to fix, log findings in docs/daily_review.md, commit and push. A paused project stays paused: the review does not restart its processes.
+Long-running sessions (a project's main or runner session) re-read the full master prompt and CLAUDE.md once a day after git pull, so they work from the current version, not the copy loaded at session start.
 
 ## Efficiency first (owner directive 2026-12-10)
 Always use the most efficient path available (API or CLI over clicking, free compute over paid credits, batch and parallel over serial, reuse over rebuild), using every tool at our disposal, and tell the owner at once when a faster way needs them. See the same section in CLAUDE.md.
