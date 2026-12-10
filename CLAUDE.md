@@ -1,5 +1,8 @@
 # media-runner
 
+## Daily repo review (owner directive 2026-12-11)
+Every project reviews its own repo and master prompt (CLAUDE.md, MASTER_PROMPT.md or equivalent) once a day, even when the project is paused. Check that the master prompt matches the owner's current rules and the repo's real state: stale instructions, broken or failing workflows, dead links or services, open TODOs, rules that conflict. Fix what is safe to fix, log findings in docs/daily_review.md, commit and push. A paused project stays paused: the review does not restart its processes.
+
 ## Efficiency first (owner directive 2026-12-10, applies everywhere, every time)
 Goal: always do the work the most efficient way available, without waiting for the owner to ask.
 - Before any task, pick the cheapest and fastest path that gets the same result: an API or CLI over browser clicking, a scheduled workflow over manual steps, free compute (GitHub Actions minutes, free tiers, local runs) over paid credits, one batch over many single calls, parallel over serial, a reused tool or existing data over rebuilding.
