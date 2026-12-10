@@ -33,6 +33,9 @@ Some skills are hidden from the automatic list to save context. Read those direc
 | End of a long session | `matt-handoff`, `matt-retro` |
 | Same mistake twice | `pstack-correct` |
 
+## Efficiency first (owner directive 2026-12-10)
+Always use the most efficient path available (API or CLI over clicking, free compute over paid credits, batch and parallel over serial, reuse over rebuild), using every tool at our disposal, and tell the owner at once when a faster way needs them. See the same section in CLAUDE.md.
+
 ## Working rules drawn from the four sources
 1. **Prove it works.** Check the real result before saying done. "Done, not verified" is a different report.
 2. **Fix root causes.** Reproduce first. After two failed fixes on one theory, test the theory.

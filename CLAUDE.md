@@ -1,5 +1,13 @@
 # media-runner
 
+## Efficiency first (owner directive 2026-12-10, applies everywhere, every time)
+Goal: always do the work the most efficient way available, without waiting for the owner to ask.
+- Before any task, pick the cheapest and fastest path that gets the same result: an API or CLI over browser clicking, a scheduled workflow over manual steps, free compute (GitHub Actions minutes, free tiers, local runs) over paid credits, one batch over many single calls, parallel over serial, a reused tool or existing data over rebuilding.
+- Spend budget (money, credits, tokens, the owner's time) only where nothing free does the job. Measure and estimate for free first, then spend the minimum to confirm.
+- GitHub is one option, not the default: use every tool and service at our disposal (connectors, APIs, CLIs, scheduled tasks, background agents, free tiers) and choose whichever is most efficient for the task.
+- When a faster or cheaper way needs the owner (a token, a login, a one-time click), say so right away with the exact steps, and keep working on everything else meanwhile.
+- When a better method is found mid-task, switch to it and note it in the repo so future sessions start from it.
+
 ## Website design standard (mandatory, every site)
 - Every website must be interesting, colorful and extremely engaging. Never boring, never plain or gray-on-white.
 - Use a bold, vibrant palette, color blocks or gradients, and lively motion where it helps.
