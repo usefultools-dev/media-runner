@@ -23,3 +23,15 @@ Goal: always do the work the most efficient way available, without waiting for t
 ## AI skills SOP (owner directive 2026-12-10)
 - At the start of every session read `docs/sop/AI_SKILLS_SOP.md`. Use the matching skill in `.claude/skills/` for the task.
 - The owner's rules and this repo's master prompt always win over a skill.
+
+## Cloud and desktop sync (owner rule 2026-12-12, applies to every session)
+
+Goal: the owner talks to either side (cloud session or Mac desktop app session) from anywhere, and both stay in step. No flipping between apps.
+
+1. The repo is the shared brain. Every session, cloud or Mac, runs `git pull --rebase --autostash` before work and commits and pushes after every stage. The Mac keeps its clones in ~/Projects in step on its own every 5 minutes (LaunchAgent `com.usefultools.autosync`: fast-forward pull, push of already-committed work; it never auto-commits, never force-pushes, and skips a clone with uncommitted changes).
+2. One project, fixed sessions. docs/SESSIONS.md lists this project's main cloud session, runner session and Mac desktop session. Project work happens only in those. Never start a fresh session for project work. When a session id changes, update docs/SESSIONS.md and push.
+3. Talking across sides. To hand anything to the other side, do both: (a) write it to `docs/inbox/to-desktop/<UTC yyyy-mm-dd-hhmm>-<slug>.md` or `docs/inbox/to-cloud/...` (what to do, done-when, reply-to session id) and push; (b) send_message to the target session id from docs/SESSIONS.md. The file survives if the target is asleep; the message wakes it if it is up.
+4. Every session checks its inbox folder at start and at every check-in. It does the job, moves the file to `docs/inbox/done/` with one result line, pushes, and sends a one-line reply to the sender. The owner sees the same result on both sides.
+5. Desktop-only work (the owner's signed-in Chrome, Mac apps such as Ableton, local files, computer use): a cloud session never asks the owner to switch apps. It queues the job to-desktop and messages the Mac session, which runs it. If the Mac is asleep the job waits in the inbox and runs on wake; tell the owner one line only if it is time-critical. Cloud-only work asked of the Mac session goes the same way via to-cloud.
+6. No Allow clicks for routed jobs: Mac sessions and scheduled tasks run in auto mode (set once by the owner). Claude never clicks Allow and never changes permission modes itself. Sign-ins, payments, legal and identity steps still go to the owner, at most two steps per message.
+7. The daily repo review checks this section, docs/SESSIONS.md and stale inbox files (older than 24 h) and fixes or flags them.
