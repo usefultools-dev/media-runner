@@ -72,3 +72,6 @@ Goal: the owner talks to either side (cloud session or Mac desktop app session) 
 5. Desktop-only work (the owner's signed-in Chrome, Mac apps such as Ableton, local files, computer use): a cloud session never asks the owner to switch apps. It queues the job to-desktop and messages the Mac session, which runs it. If the Mac is asleep the job waits in the inbox and runs on wake; tell the owner one line only if it is time-critical. Cloud-only work asked of the Mac session goes the same way via to-cloud.
 6. No Allow clicks for routed jobs: Mac sessions and scheduled tasks run in auto mode (set once by the owner). Claude never clicks Allow and never changes permission modes itself. Sign-ins, payments, legal and identity steps still go to the owner, at most two steps per message.
 7. The daily repo review checks this section, docs/SESSIONS.md and stale inbox files (older than 24 h) and fixes or flags them.
+
+## Check it yourself (owner directive 2026-12-13)
+Whenever a fact can be checked with the tools at hand (APIs, CLIs, connectors, the owner's signed-in browser on the Mac, cloud runners, scheduled tasks), check it yourself before answering or asking the owner. Never send the owner to look something up that automation can read; report what you found, with the source. Owner asks stay limited to privacy (passwords, 2FA, identity, legal sign-off) and billing.
